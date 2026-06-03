@@ -1,0 +1,15 @@
+1. Установи Python
+
+2. Установи библиотеки:
+
+pip install -r requirements.txt
+
+3. Открой файл config.py
+
+4. Вставь токен бота:
+
+BOT_TOKEN = "ТВОЙ_ТОКЕН"
+
+5. Запусти:
+
+python bot.py
